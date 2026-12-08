@@ -929,6 +929,26 @@ a:focus-visible {
 }
 
 
+/* Who is LEMPUNG for? */
+
+.who-section {
+  background: var(--paper);
+  padding: 110px 0;
+}
+
+.who-section .who-content {
+  max-width: 790px;
+  margin: 0 auto;
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .who-section {
+    padding: 70px 0;
+  }
+}
+
 /* About page responsive */
 
 @media (max-width: 950px) {
